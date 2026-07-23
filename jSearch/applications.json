@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "company": "Apple",
+    "role": "Product Designer, HID Instructional Products",
+    "roleNumber": "200613718-0836",
+    "dateApplied": "2026-06-24",
+    "resumeFile": "resumes/1-apple-hid-instructional-ats.html",
+    "status": "Applied",
+    "link": ""
+  },
+  {
+    "id": 2,
+    "company": "Apple",
+    "role": "Product Designer, Creator Studio",
+    "roleNumber": "200646780-0836",
+    "dateApplied": "2026-06-24",
+    "resumeFile": "resumes/2-apple-creator-studio-ats.html",
+    "status": "Applied",
+    "link": ""
+  },
+  {
+    "id": 3,
+    "company": "Apple",
+    "role": "Product Designer, Ads & Business Tools",
+    "roleNumber": "200624613-0836",
+    "dateApplied": "2026-06-25",
+    "resumeFile": "resumes/4-apple-ads-business-ats.html",
+    "status": "Applied",
+    "link": ""
+  },
+  {
+    "id": 4,
+    "company": "Instacart",
+    "role": "Sr. Product Designer II, Design Systems",
+    "roleNumber": "",
+    "dateApplied": "2026-06-25",
+    "resumeFile": "resumes/5-instacart-design-systems-ats.html",
+    "status": "Applied",
+    "link": ""
+  }
+]

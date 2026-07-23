@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Piyush Modi — Resume</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #111;
+    background: #fff;
+  }
+
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 40px;
+  }
+
+  h1 {
+    font-size: 20pt;
+    font-weight: bold;
+    letter-spacing: -0.01em;
+    margin-bottom: 3px;
+  }
+
+  .headline {
+    font-size: 10pt;
+    color: #333;
+    margin-bottom: 4px;
+  }
+
+  .contact {
+    font-size: 9pt;
+    color: #555;
+    margin-bottom: 28px;
+  }
+
+  .contact a {
+    color: #555;
+    text-decoration: none;
+  }
+
+  h2 {
+    font-size: 8pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    border-bottom: 1.5px solid #111;
+    padding-bottom: 3px;
+    margin-top: 22px;
+    margin-bottom: 14px;
+  }
+
+  .role {
+    margin-bottom: 16px;
+  }
+
+  .role-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .company {
+    font-weight: bold;
+    font-size: 10.5pt;
+  }
+
+  .period {
+    font-size: 9pt;
+    color: #555;
+    white-space: nowrap;
+  }
+
+  .role-title {
+    font-size: 9pt;
+    color: #444;
+    margin-bottom: 5px;
+    margin-top: 1px;
+  }
+
+  ul {
+    padding-left: 18px;
+  }
+
+  ul li {
+    font-size: 9.5pt;
+    line-height: 1.55;
+    margin-bottom: 3px;
+    color: #1a1a1a;
+  }
+
+  .edu-item {
+    margin-bottom: 6px;
+  }
+
+  .edu-degree {
+    font-weight: bold;
+    font-size: 9.5pt;
+  }
+
+  .edu-school {
+    font-size: 9pt;
+    color: #444;
+  }
+
+  .skills-group {
+    margin-bottom: 5px;
+    font-size: 9.5pt;
+  }
+
+  .skills-label {
+    font-weight: bold;
+  }
+
+  .project {
+    margin-bottom: 5px;
+    font-size: 9.5pt;
+  }
+
+  .project-name {
+    font-weight: bold;
+  }
+
+  @media print {
+    body { background: white; }
+    .page { padding: 14mm 16mm; max-width: 100%; }
+    .print-btn { display: none; }
+  }
+
+  @page { size: A4; margin: 0; }
+
+  .print-btn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: #111;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9pt;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    letter-spacing: 0.03em;
+  }
+
+  .print-btn:hover { background: #333; }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <h1>Piyush Modi</h1>
+  <div class="headline">Senior Product Designer &middot; Design Systems &middot; Enterprise UX &middot; Design Engineering</div>
+  <div class="contact">
+    Sacramento, CA &nbsp;&middot;&nbsp;
+    <a href="mailto:piyushmodi01@gmail.com">piyushmodi01@gmail.com</a> &nbsp;&middot;&nbsp;
+    <a href="https://piyushmodi.com">piyushmodi.com</a> &nbsp;&middot;&nbsp;
+    <a href="https://linkedin.com/in/piyushmodi01">linkedin.com/in/piyushmodi01</a>
+  </div>
+
+  <h2>Experience</h2>
+
+  <div class="role">
+    <div class="role-header">
+      <span class="company">Apple (via Red Oak Tech)</span>
+      <span class="period">Jun 2025 &ndash; Present</span>
+    </div>
+    <div class="role-title">Senior Product Designer, Contract</div>
+    <ul>
+      <li>Proposed and built the team's internal design system: 218 tokens, 25 components, 7 breakpoints, with a 7-phase component process I audit end-to-end before anything ships to engineering.</li>
+      <li>Sole designer across an internal enterprise platform spanning 8+ interconnected products, owning cross-product consistency for thousands of daily users.</li>
+      <li>Designed a role-based access control system and a data export tool, translating complex permission and data-grid logic into interfaces non-technical stakeholders could review and approve.</li>
+      <li>Redesigned an internal meeting room booking platform used across every campus, rebuilding it end-to-end to match the design system and shipping mobile + web.</li>
+      <li>Built and shipped internal AI-assisted tools adopted team-wide: an accessibility checker, a BRD-to-design-gap analyzer for PMs, and a React-based data-table builder, reducing manual review and handoff work across design and product.</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-header">
+      <span class="company">MathWorks</span>
+      <span class="period">Jun 2022 &ndash; Feb 2024</span>
+    </div>
+    <div class="role-title">Senior Product Designer / Design Lead</div>
+    <ul>
+      <li>Diagnosed a feature-discovery failure for a technically sophisticated audience: 1 of 7 engineers could find a key feature. Redesigned within real codebase constraints. Discovery improved to 7 of 7, task time dropped from 35&ndash;45s to 5&ndash;8s.</li>
+      <li>Documented interaction specs precisely enough that engineers who'd maintained the codebase for years confirmed the design was correct before the PM or researcher responded.</li>
+      <li>Maintained 50+ design-system components; presented &ldquo;Articulating Design Decisions&rdquo; to 100+ designers globally.</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-header">
+      <span class="company">Deloitte Consulting</span>
+      <span class="period">Aug 2017 &ndash; Dec 2020</span>
+    </div>
+    <div class="role-title">Product Designer</div>
+    <ul>
+      <li>Designed a configurable form platform translating complex, conditional government data logic into a UI usable by non-technical case workers. Deployed across 5+ state programs; still live.</li>
+      <li>Sole designer on a 6-person team; won 3+ government RFPs with a working demo instead of a proposal deck, cutting per-engagement development time by 40%.</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-header">
+      <span class="company">Copal.ai</span>
+      <span class="period">Feb 2024 &ndash; Nov 2024</span>
+    </div>
+    <div class="role-title">Product Designer</div>
+    <ul>
+      <li>Designed and built a 50+ component design system shared across three AI-powered products with distinct user types (professors, students, administrators), end-to-end from concept to launch.</li>
+    </ul>
+  </div>
+
+  <div class="role">
+    <div class="role-header">
+      <span class="company">ChipReady &middot; Capmov</span>
+      <span class="period">Nov 2024 &ndash; Present</span>
+    </div>
+    <div class="role-title">Product Design Advisor &middot; Co-Founder / Product Design Consultant</div>
+    <ul>
+      <li>Advised product and UX direction for an AI-powered workforce platform (part-time) while running a design consultancy for restaurant and food-tech clients on the side.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+
+  <div class="edu-item">
+    <div class="edu-degree">MS, Human-Computer Interaction</div>
+    <div class="edu-school">San Jose State University</div>
+  </div>
+  <div class="edu-item">
+    <div class="edu-degree">BCA, Computer Applications</div>
+    <div class="edu-school">Symbiosis International University</div>
+  </div>
+
+  <h2>Skills</h2>
+
+  <div class="skills-group">
+    <span class="skills-label">Design:</span> Design Systems, Enterprise UX, Information Architecture, Interaction Design, Component Specs, Usability Research, Prototyping, Accessibility
+  </div>
+  <div class="skills-group">
+    <span class="skills-label">Tools:</span> Sketch, Figma, Keynote, HTML/CSS/JS, React
+  </div>
+  <div class="skills-group">
+    <span class="skills-label">Design Engineering:</span> AI-assisted prototyping, Vibe coding, Sketch plugins, Browser extensions, Design tooling
+  </div>
+
+  <h2>Side Projects</h2>
+
+  <div class="project">
+    <span class="project-name">Accessibility Checker</span> &mdash; Bookmarklet + Sketch plugin + browser extension for compliance review. Adopted across design and PM teams.
+  </div>
+  <div class="project">
+    <span class="project-name">BRD Design-Gap Analyzer</span> &mdash; Tool for PMs to self-serve structured design-gap analysis before a brief reaches a designer.
+  </div>
+  <div class="project">
+    <span class="project-name">AG Grid Builder</span> &mdash; React tool for generating code-accurate data-table exports for design files.
+  </div>
+  <div class="project">
+    <span class="project-name">Symbol Override Manager</span> &mdash; Sketch plugin for managing symbol overrides at scale.
+  </div>
+
+</div>
+
+<button class="print-btn" onclick="window.print()">Save as PDF</button>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Independently version-controlled subprojects — not part of this repo
+/portfolio/
+/career-ops/
+
+# OS
+.DS_Store
